@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>堡垒守望者 - 技术支持 | Citadel Watcher - Support</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.2);
+        }
+        
+        .header p {
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px 30px;
+        }
+        
+        .section {
+            margin-bottom: 40px;
+        }
+        
+        .section h2 {
+            color: #667eea;
+            font-size: 1.8em;
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .section h3 {
+            color: #764ba2;
+            font-size: 1.3em;
+            margin: 20px 0 10px 0;
+        }
+        
+        .section p, .section li {
+            margin-bottom: 10px;
+            color: #555;
+        }
+        
+        .section ul {
+            margin-left: 20px;
+        }
+        
+        .contact-box {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #667eea;
+            margin: 20px 0;
+        }
+        
+        .contact-box strong {
+            color: #667eea;
+        }
+        
+        .faq-item {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            transition: transform 0.2s;
+        }
+        
+        .faq-item:hover {
+            transform: translateX(5px);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+        
+        .faq-question {
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 10px;
+            font-size: 1.1em;
+        }
+        
+        .faq-answer {
+            color: #555;
+        }
+        
+        .lang-switch {
+            text-align: center;
+            margin: 20px 0;
+        }
+        
+        .lang-switch button {
+            background: #667eea;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin: 0 5px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 1em;
+            transition: background 0.3s;
+        }
+        
+        .lang-switch button:hover {
+            background: #764ba2;
+        }
+        
+        .lang-switch button.active {
+            background: #764ba2;
+        }
+        
+        .lang-content {
+            display: none;
+        }
+        
+        .lang-content.active {
+            display: block;
+        }
+        
+        footer {
+            background: #2d3748;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 0.9em;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🏰 堡垒守望者</h1>
+            <p>Citadel Watcher - Technical Support</p>
+        </div>
+        
+        <div class="lang-switch">
+            <button onclick="switchLang('zh')" class="active" id="btn-zh">中文</button>
+            <button onclick="switchLang('en')" id="btn-en">English</button>
+        </div>
+        
+        <div class="content">
+            <!-- 中文内容 -->
+            <div id="content-zh" class="lang-content active">
+                <div class="section">
+                    <h2>📧 联系我们</h2>
+                    <div class="contact-box">
+                        <p><strong>电子邮件：</strong> support@citadelwatcher.com</p>
+                        <p><strong>响应时间：</strong> 24-48小时内回复</p>
+                        <p><strong>工作时间：</strong> 周一至周五 9:00-18:00 (GMT+8)</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h2>❓ 常见问题</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 如何开始游戏？</div>
+                        <div class="faq-answer">A: 点击主菜单的"开始游戏"按钮，然后选择您想要挑战的关卡。建议新手从第一关"平原入口"开始。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 如何建造防御塔？</div>
+                        <div class="faq-answer">A: 在游戏界面底部选择您想要建造的防御塔类型（箭塔、魔法塔或加农炮），然后点击地图上的空白位置即可建造。确保您有足够的金币。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 技能如何使用？</div>
+                        <div class="faq-answer">A: 游戏界面下方有两个技能按钮：核弹和冰冻。点击即可使用，但需要等待冷却时间。核弹对所有敌人造成伤害，冰冻减缓所有敌人速度。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 如何切换语言？</div>
+                        <div class="faq-answer">A: 在主菜单点击地球图标，可以选择8种语言：中文、英语、日语、韩语、法语、德语、西班牙语、俄语。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 如何关闭音效或音乐？</div>
+                        <div class="faq-answer">A: 在游戏界面右上角有两个按钮：喇叭图标控制背景音乐，铃铛图标控制音效。点击即可开启/关闭。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 游戏卡顿怎么办？</div>
+                        <div class="faq-answer">A: 请尝试关闭其他后台应用，或重启设备。建议在 iOS 14.0 或更高版本上运行以获得最佳体验。</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: 如何暂停游戏？</div>
+                        <div class="faq-answer">A: 点击游戏界面右上角的暂停按钮（⏸）即可暂停游戏。</div>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h2>🎮 游戏指南</h2>
+                    <h3>防御塔类型：</h3>
+                    <ul>
+                        <li><strong>箭塔（100金币）：</strong>射速快，适合对付大量普通敌人</li>
+                        <li><strong>魔法塔（200金币）：</strong>伤害高，对精英敌人效果显著</li>
+                        <li><strong>加农炮（300金币）：</strong>范围伤害，群体攻击利器</li>
+                    </ul>
+                    
+                    <h3>敌人类型：</h3>
+                    <ul>
+                        <li><strong>普通敌人：</strong>生命值低，移动速度中等</li>
+                        <li><strong>精英敌人：</strong>生命值高，每3波出现一次</li>
+                        <li><strong>Boss敌人：</strong>生命值极高，每5波出现一次</li>
+                    </ul>
+                    
+                    <h3>游戏技巧：</h3>
+                    <ul>
+                        <li>在敌人路径的转角处建造防御塔可以最大化攻击时间</li>
+                        <li>合理搭配不同类型的防御塔</li>
+                        <li>优先攻击精英和Boss敌人</li>
+                        <li>在关键时刻使用技能可以扭转战局</li>
+                        <li>每个关卡的敌人路径都不同，需要调整策略</li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2>🔧 系统要求</h2>
+                    <ul>
+                        <li>iOS 14.0 或更高版本</li>
+                        <li>iPhone、iPad 和 iPod touch 兼容</li>
+                        <li>需要约 50MB 存储空间</li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2>📝 反馈与建议</h2>
+                    <p>我们非常重视您的反馈！如果您有任何建议或发现了问题，请通过以下方式联系我们：</p>
+                    <div class="contact-box">
+                        <p><strong>邮箱：</strong> feedback@citadelwatcher.com</p>
+                        <p>您的反馈将帮助我们不断改进游戏体验！</p>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- English Content -->
+            <div id="content-en" class="lang-content">
+                <div class="section">
+                    <h2>📧 Contact Us</h2>
+                    <div class="contact-box">
+                        <p><strong>Email:</strong> support@citadelwatcher.com</p>
+                        <p><strong>Response Time:</strong> Within 24-48 hours</p>
+                        <p><strong>Business Hours:</strong> Monday-Friday 9:00-18:00 (GMT+8)</p>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h2>❓ Frequently Asked Questions</h2>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: How do I start the game?</div>
+                        <div class="faq-answer">A: Click the "Start Game" button on the main menu, then select the level you want to challenge. Beginners are recommended to start with Level 1 "Plains Entrance".</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: How do I build defense towers?</div>
+                        <div class="faq-answer">A: Select the tower type you want to build (Archer, Magic, or Cannon) at the bottom of the game interface, then tap an empty spot on the map. Make sure you have enough gold.</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: How do I use skills?</div>
+                        <div class="faq-answer">A: There are two skill buttons at the bottom of the game interface: Nuke and Freeze. Tap to use them, but you need to wait for the cooldown. Nuke damages all enemies, Freeze slows all enemies.</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: How do I change the language?</div>
+                        <div class="faq-answer">A: Click the globe icon on the main menu to choose from 8 languages: Chinese, English, Japanese, Korean, French, German, Spanish, Russian.</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: How do I turn off sound effects or music?</div>
+                        <div class="faq-answer">A: There are two buttons in the top right corner of the game interface: the speaker icon controls background music, the bell icon controls sound effects. Tap to toggle on/off.</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: What should I do if the game lags?</div>
+                        <div class="faq-answer">A: Try closing other background apps or restart your device. We recommend running on iOS 14.0 or higher for the best experience.</div>
+                    </div>
+                    
+                    <div class="faq-item">
+                        <div class="faq-question">Q: How do I pause the game?</div>
+                        <div class="faq-answer">A: Tap the pause button (⏸) in the top right corner of the game interface.</div>
+                    </div>
+                </div>
+                
+                <div class="section">
+                    <h2>🎮 Game Guide</h2>
+                    <h3>Tower Types:</h3>
+                    <ul>
+                        <li><strong>Archer Tower (100 gold):</strong> Fast firing rate, ideal for large groups of basic enemies</li>
+                        <li><strong>Magic Tower (200 gold):</strong> High damage, effective against elite enemies</li>
+                        <li><strong>Cannon Tower (300 gold):</strong> Area damage, perfect for group attacks</li>
+                    </ul>
+                    
+                    <h3>Enemy Types:</h3>
+                    <ul>
+                        <li><strong>Basic Enemies:</strong> Low health, medium movement speed</li>
+                        <li><strong>Elite Enemies:</strong> High health, appears every 3 waves</li>
+                        <li><strong>Boss Enemies:</strong> Very high health, appears every 5 waves</li>
+                    </ul>
+                    
+                    <h3>Game Tips:</h3>
+                    <ul>
+                        <li>Build towers at path corners to maximize attack time</li>
+                        <li>Mix different tower types strategically</li>
+                        <li>Prioritize elite and boss enemies</li>
+                        <li>Use skills at critical moments to turn the tide</li>
+                        <li>Each level has different enemy paths, adjust your strategy accordingly</li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2>🔧 System Requirements</h2>
+                    <ul>
+                        <li>iOS 14.0 or later</li>
+                        <li>Compatible with iPhone, iPad, and iPod touch</li>
+                        <li>Requires approximately 50MB of storage</li>
+                    </ul>
+                </div>
+                
+                <div class="section">
+                    <h2>📝 Feedback & Suggestions</h2>
+                    <p>We value your feedback! If you have any suggestions or found any issues, please contact us:</p>
+                    <div class="contact-box">
+                        <p><strong>Email:</strong> feedback@citadelwatcher.com</p>
+                        <p>Your feedback helps us continuously improve the game experience!</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>© 2025 Citadel Watcher. All rights reserved.</p>
+            <p>Version 1.0</p>
+        </footer>
+    </div>
+    
+    <script>
+        function switchLang(lang) {
+            // Hide all content
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.lang-switch button').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            
+            // Show selected content
+            document.getElementById('content-' + lang).classList.add('active');
+            document.getElementById('btn-' + lang).classList.add('active');
+        }
+    </script>
+</body>
+</html>
